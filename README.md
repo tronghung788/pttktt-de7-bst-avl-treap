@@ -104,12 +104,3 @@ python plot_charts.py
 ```
 
 Script đọc các cột `n`, `log2n`, `KichBan`, `LoaiCay`, `SoLanLap`, `ChieuCao_TB`, `DoLechChuan_H`, `h_div_log2n`, `ThoiGian_TB_ms`, `DoLechChuan_T_ms`, `HopLe` để xuất 7 đồ thị (`.png` và `.pdf`) vào `charts/`:
-- **Hình 5.1–5.3:** Phân tích chiều cao và thời gian chèn riêng cho `BST`, `AVL`, `Treap` kèm đường khớp lý thuyết.
-- **Hình 5.4–5.6:** So sánh chiều cao ở kịch bản Ngẫu nhiên, Tăng dần/Giảm dần (thang log) và tỉ số chuẩn hóa `h / log2(n)`.
-- **Hình 5.7:** So sánh thời gian chèn `n` khóa trên cả 3 kịch bản (kèm khung phóng to `AVL` vs `Treap`).
-
-## 7. Đóng gói & nộp bài
-- Báo cáo `PDF` (đã cập nhật Mục lục, Danh mục hình vẽ và Danh mục bảng).
-- Mã nguồn C++ + `README.md`, thư mục `tests/` (kèm `manifest.csv`, `tests_benchmark_results.csv`), `benchmark_results.csv`, `plot_charts.py` + `charts/`.
-- Slide thuyết trình (`PDF`/`PPTX`) và tệp `.txt` chứa liên kết nộp bài (repo đúng commit, báo cáo, slide, video demo có quyền xem cho giảng viên).
-- Loại trừ các tệp build tạm hoặc tệp rác không cần thiết trước khi nén/chốt commit.
