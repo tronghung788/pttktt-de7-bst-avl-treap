@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="BaiTapLon.vcxproj" Id="08400e5e-fbb9-4a94-a498-affe9c702cde" />
+</Solution>

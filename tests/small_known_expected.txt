@@ -1,0 +1,51 @@
+=== BO TEST NHO CO DAP AN DA BIET (tests/small_known.txt) ===
+Du lieu dau vao (7 khoa): 10 20 30 40 50 25 5
+
+1) BST (khong tu can bang):
+- size       : 7
+- height     : 4
+- preOrder   : 10 5 20 30 25 40 50
+- inOrder    : 5 10 20 25 30 40 50
+- postOrder  : 5 25 50 40 30 20 10
+- levelOrder : 10 5 20 30 25 40 50
+- search(25) : TRUE | search(99): FALSE
+- Sau remove(20):
+  - size       : 6
+  - height     : 3
+  - preOrder   : 10 5 30 25 40 50
+  - inOrder    : 5 10 25 30 40 50
+  - postOrder  : 5 25 50 40 30 10
+  - levelOrder : 10 5 30 25 40 50
+
+2) AVL (tu can bang chat, kiem chung xoay RR va RL):
+- size       : 7
+- height     : 3
+- preOrder   : 30 20 10 5 25 40 50
+- inOrder    : 5 10 20 25 30 40 50
+- postOrder  : 5 10 25 20 50 40 30
+- levelOrder : 30 20 40 10 25 50 5
+- search(25) : TRUE | search(99): FALSE
+- Sau remove(20) (tu can bang lai):
+  - size       : 6
+  - height     : 2
+  - preOrder   : 30 10 5 25 40 50
+  - inOrder    : 5 10 25 30 40 50
+  - postOrder  : 5 25 10 50 40 30
+  - levelOrder : 30 10 40 5 25 50
+
+3) Treap (seed = 12345):
+- size       : 7
+- height     : 3
+- preOrder   : 30 20 10 5 25 50 40
+- inOrder    : 5 10 20 25 30 40 50
+- postOrder  : 5 10 25 20 40 50 30
+- levelOrder : 30 20 50 10 25 40 5
+- search(25) : TRUE | search(99): FALSE
+- Sau remove(20):
+  - size       : 6
+  - height     : 2
+  - preOrder   : 30 10 5 25 50 40
+  - inOrder    : 5 10 25 30 40 50
+  - postOrder  : 5 25 10 40 50 30
+  - levelOrder : 30 10 50 5 25 40
+

@@ -1,0 +1,25 @@
+filename,n,scenario,seed
+n500_ngau_nhien_seed12845.txt,500,Ngau nhien,12845
+n500_tang_dan.txt,500,Tang dan,0
+n500_giam_dan.txt,500,Giam dan,0
+n1000_ngau_nhien_seed13345.txt,1000,Ngau nhien,13345
+n1000_tang_dan.txt,1000,Tang dan,0
+n1000_giam_dan.txt,1000,Giam dan,0
+n2500_ngau_nhien_seed14845.txt,2500,Ngau nhien,14845
+n2500_tang_dan.txt,2500,Tang dan,0
+n2500_giam_dan.txt,2500,Giam dan,0
+n5000_ngau_nhien_seed17345.txt,5000,Ngau nhien,17345
+n5000_tang_dan.txt,5000,Tang dan,0
+n5000_giam_dan.txt,5000,Giam dan,0
+n10000_ngau_nhien_seed22345.txt,10000,Ngau nhien,22345
+n10000_tang_dan.txt,10000,Tang dan,0
+n10000_giam_dan.txt,10000,Giam dan,0
+n25000_ngau_nhien_seed37345.txt,25000,Ngau nhien,37345
+n25000_tang_dan.txt,25000,Tang dan,0
+n25000_giam_dan.txt,25000,Giam dan,0
+n50000_ngau_nhien_seed62345.txt,50000,Ngau nhien,62345
+n50000_tang_dan.txt,50000,Tang dan,0
+n50000_giam_dan.txt,50000,Giam dan,0
+n100000_ngau_nhien_seed112345.txt,100000,Ngau nhien,112345
+n100000_tang_dan.txt,100000,Tang dan,0
+n100000_giam_dan.txt,100000,Giam dan,0
